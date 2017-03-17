@@ -19,7 +19,9 @@ and:
 `'new_view.dashboard_add' => 'new_view.dashboard_add'`
 6. go to this address:
 `C:\xampp\htdocs\ehsan\administrator\components\com_componentbuilder\assets\images\icons`
+
 7. add an icon/image and name it : `new_view_add.png`
+
 8. create or copy Model and View and Controller, and name them 'ComponentbuilderModelNew_view' and ... .
 
 
